@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Swaathi C — AI and Data Analytics</title>
+  <desc id="desc">A burgundy and midnight themed banner introducing Swaathi C.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset=".55" stop-color="#260D1A"/>
+      <stop offset="1" stop-color="#451126"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E5B5C7" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#E5B5C7" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+  <circle cx="970" cy="175" r="250" fill="url(#glow)"/>
+  <g fill="none" stroke="#C77B9B" stroke-opacity=".35">
+    <circle cx="980" cy="190" r="118"/>
+    <circle cx="980" cy="190" r="154" stroke-dasharray="5 12"/>
+    <path d="M825 190h310M980 35v310" stroke-opacity=".2"/>
+  </g>
+  <g fill="#E5B5C7" opacity=".8">
+    <circle cx="860" cy="100" r="3"/><circle cx="1088" cy="115" r="2.5"/>
+    <circle cx="1100" cy="270" r="3"/><circle cx="890" cy="300" r="2"/>
+  </g>
+  <path d="M70 292 C250 250 340 330 510 280 S760 245 920 285 S1080 300 1140 255" fill="none" stroke="url(#shine)" stroke-width="2"/>
+  <text x="82" y="100" fill="#C77B9B" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5">HELLO, WORLD — I'M</text>
+  <text x="78" y="190" fill="#F8F0F3" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="1">SWAATHI C.</text>
+  <text x="84" y="238" fill="#E5B5C7" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="1">AI &amp; DATA ANALYTICS STUDENT</text>
+  <text x="84" y="275" fill="#F8F0F3" fill-opacity=".72" font-family="Arial, Helvetica, sans-serif" font-size="16">Curious about data, intelligent systems &amp; meaningful technology.</text>
+  <rect x="84" y="318" width="230" height="3" rx="2" fill="#C77B9B"/>
+  <text x="84" y="350" fill="#E5B5C7" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">LEARN  •  BUILD  •  EXPLORE</text>
+</svg>
